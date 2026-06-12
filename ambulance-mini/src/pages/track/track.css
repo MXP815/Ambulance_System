@@ -1,0 +1,159 @@
+.track-page {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 20px;
+}
+
+.status-card {
+  background: linear-gradient(135deg, #1890ff 0%, #36cfc9 100%);
+  padding: 20px;
+  color: #ffffff;
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.status-title {
+  font-size: 16px;
+}
+
+.status-badge {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.status-info {
+  margin-top: 8px;
+}
+
+.info-text {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.info-section {
+  background-color: #ffffff;
+  margin: 12px;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.section-title {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 16px;
+  padding-left: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.info-value {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.progress-section {
+  background-color: #ffffff;
+  margin: 12px;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.timeline {
+  padding-left: 8px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 24px;
+  padding-bottom: 24px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #d9d9d9;
+  z-index: 1;
+}
+
+.timeline-item.active .timeline-dot {
+  background-color: #1890ff;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 5px;
+  top: 20px;
+  width: 2px;
+  height: calc(100% - 20px);
+  background-color: #e8e8e8;
+}
+
+.timeline-item.active .timeline-line {
+  background-color: #1890ff;
+}
+
+.timeline-content {
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.timeline-item.active .timeline-content {
+  background-color: #e6f7ff;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.timeline-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.timeline-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.timeline-desc {
+  font-size: 12px;
+  color: #666;
+}

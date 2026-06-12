@@ -1,0 +1,39 @@
+.record {
+  padding: 20px;
+  background: #f5f5f5;
+  min-height: 100vh;
+
+  .record-list {
+    .record-item {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 15px;
+
+      .record-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+
+        .date {
+          font-size: 14px;
+          color: #666;
+        }
+
+        .status {
+          font-size: 14px;
+          color: #52c41a;
+        }
+      }
+
+      .record-body {
+        .hospital {
+          font-size: 16px;
+          color: #333;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+}

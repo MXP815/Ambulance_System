@@ -1,0 +1,80 @@
+.index {
+  padding: 20px;
+  background: #f5f5f5;
+  min-height: 100vh;
+
+  .header {
+    text-align: center;
+    padding: 40px 0;
+
+    .title {
+      font-size: 32px;
+      font-weight: bold;
+      color: #333;
+      display: block;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      color: #666;
+      margin-top: 10px;
+      display: block;
+    }
+  }
+
+  .emergency-btn {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+
+    .call-btn {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: #ff4d4f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(255, 77, 79, 0.4);
+
+      &::after {
+        border: none;
+      }
+
+      .btn-text {
+        color: #fff;
+        font-size: 24px;
+        font-weight: bold;
+      }
+    }
+  }
+
+  .tips {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+
+    .tip-title {
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      display: block;
+      margin-bottom: 15px;
+    }
+
+    .tip-item {
+      padding: 10px 0;
+      border-bottom: 1px solid #f0f0f0;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      text {
+        font-size: 14px;
+        color: #666;
+      }
+    }
+  }
+}
